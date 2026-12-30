@@ -6,8 +6,16 @@
   --bg: #fffbde;
   --a: #556B2F;
   --p: #222222;
-  --span: rgba(48, 48, 48);
+  --span: #444444;
   --font: "Noto Serif TC", "Noto Serif JP", "Noto Serif SC";
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #292929;
+    --a: #78815F;
+    --p: #eeeeee;
+    --span: #999999;
+  }
 }
 
 body {
@@ -129,4 +137,46 @@ u {
 hr {
   border: none;
   border-left: 1px solid var(--p);
+}
+
+
+/* 定義你的變數 */
+:root {
+  --bg: #292929;
+  --a: #78815F;
+}
+
+/* 1. Firefox 與支援標準語法的瀏覽器 */
+* {
+  scrollbar-width: thin; /* 可選：auto | thin | none */
+  scrollbar-color: var(--a) var(--bg);
+}
+
+/* 2. Chrome, Edge, Safari (WebKit 瀏覽器) */
+::-webkit-scrollbar {
+  width: 10px;  /* 垂直捲軸寬度 */
+  height: 10px; /* 水平捲軸高度 */
+}
+
+/* 捲軸軌道 (底色) */
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+/* 捲軸滑塊 (可拖曳的部分) */
+::-webkit-scrollbar-thumb {
+  background-color: var(--a);
+  border-radius: 6px; /* 圓角 */
+  /* 加上與底色相同的邊框，能讓滑塊看起來有「留白」的精緻感 */
+  border: 2px solid var(--bg); 
+}
+
+/* 滑鼠懸停在滑塊上時稍微提亮 */
+::-webkit-scrollbar-thumb:hover {
+  filter: brightness(1.2);
+}
+
+/* 垂直與水平捲軸交界處的小方塊 */
+::-webkit-scrollbar-corner {
+  background: var(--bg);
 }
