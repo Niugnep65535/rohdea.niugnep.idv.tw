@@ -1,0 +1,7 @@
+{{ define "main" }}
+  <header>
+    {{ if ne (.Param "showTime") false }}<time>{{ partial "zhdate.html" .Date }}</time>{{ end }}
+    <h1><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h1>
+  </header>
+  {{ .Content }}
+{{ end }}

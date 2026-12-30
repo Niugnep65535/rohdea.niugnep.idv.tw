@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Markdown on 豆子的部落格</title>
+		<link>http://localhost:1313/tags/markdown/</link>
+		<description>Recent content in Markdown on 豆子的部落格</description>
+		<generator>Hugo</generator>
+		<language>zh-hant</language>
+		
+		
+		
+			<copyright>基於[「創用授權第四版－姓名標示－相同方式分享」](https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant)釋出。</copyright>
+		
+		
+			<lastBuildDate>Sun, 25 Jan 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/markdown/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Markdown 语法指南</title>
+				<link>http://localhost:1313/posts/mdtest/</link>
+				<pubDate>Sun, 25 Jan 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/mdtest/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;只是一句話。&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;fshdkjalfhsdafhskdaf&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

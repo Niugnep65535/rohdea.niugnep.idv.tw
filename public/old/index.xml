@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Olds on 豆子的部落格</title>
+		<link>http://localhost:1313/old/</link>
+		<description>Recent content in Olds on 豆子的部落格</description>
+		<generator>Hugo</generator>
+		<language>zh-hant</language>
+		
+		
+		
+			<copyright>基於[「創用授權第四版－姓名標示－相同方式分享」](https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant)釋出。</copyright>
+		
+		
+			<lastBuildDate>Mon, 13 Dec 2021 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/old/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>轉戰YouTube!</title>
+				<link>http://localhost:1313/old/old-yt/</link>
+				<pubDate>Mon, 13 Dec 2021 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/old/old-yt/</guid>
+				<description>&lt;p&gt;因為我想讓同學關注我，所以決定轉戰YouTube!&#xA;但我還是會繼續寫部落格的！！&lt;/p&gt;&#xA;&lt;p&gt;YT:薛豆子Winbean2000&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Win10ReSet&#34;Up&#34;</title>
+				<link>http://localhost:1313/old/old-windows10/</link>
+				<pubDate>Sat, 30 Jan 2021 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/old/old-windows10/</guid>
+				<description>&lt;p&gt;嗨，我今天要重灌Windows 10電腦。&lt;/p&gt;&#xA;&lt;p&gt;我首先需要一個隨身碟，裡面裝Windows 10 ISO&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>再十五天就...</title>
+				<link>http://localhost:1313/old/old-christmas/</link>
+				<pubDate>Thu, 10 Dec 2020 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/old/old-christmas/</guid>
+				<description>&lt;p&gt;再15天就要聖誕節了，大家開心嗎？&lt;/p&gt;&#xA;&lt;p&gt;這邊祝大家聖誕快樂！&lt;/p&gt;&#xA;&lt;p&gt;&lt;em&gt;一張已經丟失的圖片。&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;(由WindowsVista、Windows7、Windows8.1、Mac OS X祝福大家)&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>不能看windows～</title>
+				<link>http://localhost:1313/old/old-largehard/</link>
+				<pubDate>Tue, 24 Nov 2020 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/old/old-largehard/</guid>
+				<description>&lt;p&gt;被禁止看Microsoft（尤其是Windows），講出來跟大家分享。&#xA;（其實是發洩情緒ㄡ&amp;hellip;&amp;hellip;）&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>採筊白筍真好玩！</title>
+				<link>http://localhost:1313/old/old-coba/</link>
+				<pubDate>Tue, 10 Nov 2020 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/old/old-coba/</guid>
+				<description>&lt;p&gt;今天，我去橫山國小採筊白筍。&lt;/p&gt;&#xA;&lt;p&gt;我跟同學還有他們的主任，走向一個前往筊白筍田的大斜坡（下坡），我完全停不下來！&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>DQ11</title>
+				<link>http://localhost:1313/old/old-dq11/</link>
+				<pubDate>Sun, 08 Nov 2020 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/old/old-dq11/</guid>
+				<description>&lt;p&gt;今天，我看我爸玩DQ11。&lt;/p&gt;&#xA;&lt;p&gt;之前有先看過前面的劇情，今天看魔王出現的劇情。&lt;/p&gt;&#xA;&lt;p&gt;想法：&lt;/p&gt;&#xA;&lt;p&gt;Bean：「你給我站住！！！」&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>部落格開張了！</title>
+				<link>http://localhost:1313/old/old-welcome/</link>
+				<pubDate>Sat, 07 Nov 2020 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/old/old-welcome/</guid>
+				<description>&lt;p&gt;大家好，我是豆子。我每星期會貼一次貼文，請大家多多指教！&lt;/p&gt;&#xA;&lt;p&gt;我的生日是2月25日。&lt;/p&gt;&#xA;&lt;p&gt;我的興趣是電腦。&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

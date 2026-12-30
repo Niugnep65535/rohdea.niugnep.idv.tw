@@ -1,0 +1,19 @@
+<nav class="postnav" aria-label="文章導覽">
+    {{ with .NextInSection }}
+      <a href="{{ .RelPermalink }}" class="next">
+        <span class="nav-label">下一篇</span>
+        <span class="nav-title">{{ .Title }}</span>
+      </a>
+    {{ else }}
+      <a class="next"></a>
+    {{ end }}
+    <a href="{{ "/" | relLangURL }}">首頁</a>
+    {{ with .PrevInSection }}
+        <a href="{{ .RelPermalink }}" class="pre">
+            <span class="nav-label">上一篇</span>
+            <span class="nav-title">{{ .Title }}</span>
+        </a>
+    {{ else }}
+        <a class="pre"></a>
+    {{ end }}
+</nav>

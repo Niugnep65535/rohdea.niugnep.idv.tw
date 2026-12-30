@@ -1,0 +1,15 @@
+baseURL: 'https://rohdea.niugnep.idv.tw/'
+locale: 'zh-hant'
+title: '豆子的部落格'
+theme: 'mandarin'
+copyright: '基於[「創用授權第四版－姓名標示－相同方式分享」](https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant)釋出。'
+hasCJKLanguage: true  # 重要！開啟中日韓語言支援，讓 Hugo 正確計算中文字數
+summaryLength: 40     # 調整摘要長度（中文會以字元數計算）
+
+markup:
+    goldmark:
+        renderer:
+            unsafe: true
+
+params:
+    aboutme: 我，[豆子](/about)，是一個因為主要網名沒有好的英文翻譯，新網站用家中綽號的國中生；此外，我也是四個不同部落格的作者。

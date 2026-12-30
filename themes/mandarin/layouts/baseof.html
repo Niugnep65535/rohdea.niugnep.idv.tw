@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}" dir="{{ or site.Language.Direction `ltr` }}">
+<head>
+  {{ partial "head.html" . }}
+</head>
+<body>
+  <header>
+    {{ partial "header.html" . }}
+  </header>
+  <main>
+    {{ block "main" . }}{{ end }}
+  </main>
+  <footer>
+    <hr>
+    {{ if eq .Kind "page" }}
+        {{ partial "terms.html" . }}
+    {{ end }}
+    {{ partial "footer.html" . }}
+  </footer>
+</body>
+</html>

@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Iansui&display=swap');
+:root {
+  --bg: #fffbde;
+  --a: #556B2F;
+  --p: #222222;
+  --span: rgba(48, 48, 48);
+  --font: "Noto Serif TC", "Noto Serif JP", "Noto Serif SC";
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--p);
+  font-family: var(--font);
+  line-height: 1.5;
+  margin: auto;
+  writing-mode: vertical-rl;
+  max-height: 60ch;
+  min-width: 100vw;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: var(--a);
+  text-decoration: none;
+}
+body > header {
+  display: flex;
+  margin-right: 1rem;
+}
+body > header h1 {
+  margin: 0;
+}
+body > header div {
+  margin-top: auto;
+  max-height: 30ch;
+  font-size: 0.9rem;
+}
+body > footer {
+  width: fit-content;      /* 依內容寬度縮放，不會撐滿整列 */
+  margin-left: 1rem;         /* 強制靠左 */
+  margin-right: auto;     /* 避免被 margin: 0 auto 推到中間 */
+  text-align: left;       /* 內部文字靠左 */
+}
+body > footer > p {
+  text-align: center;  
+}
+section header {
+  display: flex;
+  flex-direction: column;
+}
+section header h2 {
+  margin: 0;
+}
+section header time {
+  color: var(--span);
+  font-size: 0.9rem;
+}
+.readmore {
+  text-align: end;
+}
+em, i {
+  font-style: normal; /* 關閉瀏覽器硬掰的偽斜體 */
+  font-family: "Iansui", "DFKai-SB", "BiauKai", "STKaiti", serif;
+}
+img {
+  max-height: 100%;
+}
+
+.postnav {
+  display: flex;
+  justify-content: space-between;
+}
+.postnav a.pre,
+.postnav a.next {
+  display: flex;
+  flex-direction: column;
+  height: 13rem;
+}
+.postnav a.pre { text-align: end; }
+.nav-label {
+  font-size: 0.7rem;
+}
+blockquote {
+  writing-mode: vertical-rl;
+  line-height: 1.85;
+  padding: 2rem 1rem;
+  margin: 0 1rem;
+  position: relative;
+}
+
+/* 直書開頭：右上角括號 */
+blockquote::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 22px;
+  height: 22px;
+  border-top: 1.5px solid var(--p);
+  border-right: 1.5px solid var(--p);
+}
+
+/* 直書結尾：左下角括號 */
+blockquote::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 22px;
+  height: 22px;
+  border-bottom: 1.5px solid var(--p);
+  border-left: 1.5px solid var(--p);
+}
+main h1 a {
+  text-decoration: none
+}
+main a {
+  text-decoration: underline;
+  text-decoration-style: wavy;      /* 波浪樣式 */
+  text-decoration-thickness: 1px; /* 波浪粗細 */
+}
+u {
+  text-decoration: underline;
+}
+hr {
+  border: none;
+  border-left: 1px solid var(--p);
+}

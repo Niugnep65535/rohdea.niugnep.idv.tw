@@ -1,0 +1,37 @@
+{{- $digits := slice "〇" "一" "二" "三" "四" "五" "六" "七" "八" "九" -}}
+{{- $tens := slice "" "十" "二十" "三十" -}}
+
+{{- /* 1. 處理年份（逐位轉漢字） */ -}}
+{{- $yearStr := .Format "2006" -}}
+{{- $zhYear := "" -}}
+{{- range $ch := split $yearStr "" -}}
+  {{- $zhYear = printf "%s%s" $zhYear (index $digits (int $ch)) -}}
+{{- end -}}
+
+{{- /* 2. 處理月份（1～12） */ -}}
+{{- $m := int (.Format "1") -}}
+{{- $zhMonth := "" -}}
+{{- if lt $m 10 -}}
+  {{- $zhMonth = index $digits $m -}}
+{{- else if eq $m 10 -}}
+  {{- $zhMonth = "十" -}}
+{{- else -}}
+  {{- $zhMonth = printf "十%s" (index $digits (mod $m 10)) -}}
+{{- end -}}
+
+{{- /* 3. 處理日期（1～31） */ -}}
+{{- $d := int (.Format "2") -}}
+{{- $zhDay := "" -}}
+{{- if lt $d 10 -}}
+  {{- $zhDay = index $digits $d -}}
+{{- else -}}
+  {{- $t := div $d 10 -}}
+  {{- $u := mod $d 10 -}}
+  {{- if eq $u 0 -}}
+    {{- $zhDay = index $tens $t -}}
+  {{- else -}}
+    {{- $zhDay = printf "%s%s" (index $tens $t) (index $digits $u) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- printf "%s年%s月%s日" $zhYear $zhMonth $zhDay -}}
